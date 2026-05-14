@@ -1,0 +1,34 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+nupkg/
+.nuget/
+
+# IDE
+.vs/
+.vscode/
+*.sln.iml
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output directories
+output/
+AzureDevOpsBuilds/
+AzureDevOpsReleases/
+Scenario3Unified/
+
+# Logs
+*.log
+
+# Dependencies
+.dotnet/

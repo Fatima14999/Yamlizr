@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>yamlizr</ToolCommandName>
+    <PackageOutputPath>./nupkg</PackageOutputPath>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <AssemblyName>Yamlizr</AssemblyName>
+    <RootNamespace>Yamlizr</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Fatima14999</Authors>
+    <Description>Converts Azure DevOps classic CI/CD pipelines to YAML format at project level with Scenario 3 support for unified CI/CD workflows</Description>
+    <RepositoryUrl>https://github.com/Fatima14999/Yamlizr</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>azure-devops;yaml;ci-cd;pipeline;converter;classic;scenario3</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Azure DevOps API -->
+    <PackageReference Include="Microsoft.TeamFoundationServer.Client" Version="16.205.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Services.InteractiveProcess" Version="16.205.0" />
+    
+    <!-- CLI Argument Parsing -->
+    <PackageReference Include="CommandLineParser" Version="2.9.1" />
+    
+    <!-- YAML Processing -->
+    <PackageReference Include="YamlDotNet" Version="15.1.2" />
+    
+    <!-- Logging -->
+    <PackageReference Include="Serilog" Version="3.0.1" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="4.1.0" />
+  </ItemGroup>
+
+</Project>
