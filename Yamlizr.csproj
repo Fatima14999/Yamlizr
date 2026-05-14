@@ -14,7 +14,7 @@
     <RootNamespace>Yamlizr</RootNamespace>
     <Version>1.0.0</Version>
     <Authors>Fatima14999</Authors>
-    <Description>Converts Azure DevOps classic CI/CD pipelines to YAML format at project level with Scenario 3 support for unified CI/CD workflows</Description>
+    <Description>Converts Azure DevOps classic CI/CD pipelines to YAML format at project level with Scenario 3 support</Description>
     <RepositoryUrl>https://github.com/Fatima14999/Yamlizr</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>azure-devops;yaml;ci-cd;pipeline;converter;classic;scenario3</PackageTags>
@@ -23,8 +23,8 @@
 
   <ItemGroup>
     <!-- Azure DevOps API -->
-    <PackageReference Include="Microsoft.TeamFoundationServer.Client" Version="16.205.0" />
-    <PackageReference Include="Microsoft.VisualStudio.Services.InteractiveProcess" Version="16.205.0" />
+    <PackageReference Include="Microsoft.TeamFoundationServer.Client" Version="16.205.1" />
+    <PackageReference Include="Microsoft.VisualStudio.Services.Client" Version="16.205.1" />
     
     <!-- CLI Argument Parsing -->
     <PackageReference Include="CommandLineParser" Version="2.9.1" />
